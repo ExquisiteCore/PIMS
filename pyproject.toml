@@ -1,0 +1,22 @@
+[project]
+name = "pims"
+version = "0.1.0"
+description = "宠物信息管理系统 - Pet Information Management System"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pyinstaller>=6.17.0",
+    "pyqt5==5.15.11",
+    "pyqt5-qt5==5.15.2",
+    "pandas>=2.2.0",
+    "openpyxl>=3.1.0",
+    "reportlab>=4.0.0",
+    "pillow>=10.0.0",
+    "matplotlib>=3.8.0",
+    "plyer>=2.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.10",
+]

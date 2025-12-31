@@ -1,0 +1,8 @@
+pyinstaller>=6.17.0
+pyqt5==5.15.11
+pandas>=2.2.0
+openpyxl>=3.1.0
+reportlab>=4.0.0
+pillow>=10.0.0
+matplotlib>=3.8.0
+plyer>=2.1.0
